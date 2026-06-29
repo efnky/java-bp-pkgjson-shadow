@@ -1,0 +1,10 @@
+{
+  "name": "java-bp-pkgjson-shadow-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Decoy frontend manifest at repo root to test language-detection order (Node vs Java).",
+  "scripts": {
+    "build": "echo 'shadow frontend build placeholder — no real Node app here'",
+    "start": "echo 'no real Node server' && exit 1"
+  }
+}
